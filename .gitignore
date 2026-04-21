@@ -1,0 +1,18 @@
+# 1. Python 캐시 파일 (전체 경로 적용)
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# 2. 가상환경 (Virtual Environment)
+.venv/
+venv/
+ENV/
+
+# 3. 데이터베이스 및 로컬 설정
+*.sqlite3
+db.sqlite
+.env
+.vscode/
+
+# 4. OS 관련 파일
+Thumbs.db
